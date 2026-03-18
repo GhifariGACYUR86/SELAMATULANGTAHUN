@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    justify-content:center;
+    align-items: center;
+} 
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    min-height: 100vh;
+    background: #f3d0d7;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.gif {
+    height:300px;
+    width:300px;
+    justify-content: center;
+    align-items: center;
+    display: block;
+    margin: 0 auto;
+}
+
+h2{
+    text-align: center;
+    font-size: 1.5em;
+    color: #e94d58;
+    margin: 15px 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center; /* tengah */
+    gap: 200px; /* jarak antar tombol */
+    margin-top: 15px;
+}
+
+
+
+.no-btn {
+    position: static; /* awalnya normal dulu */
+}
+
+
+button{
+    width:150px;
+    display:flex;
+    height:inherit;
+    font-size:1.2em;
+    border-radius:30px;
+    outline:none;
+    cursor:pointer;
+    box-shadow: 0 2px 4px gray;
+    border:2px solid #e94d58 ;
+}
+
+button:nth-child(1) {
+    margin-left: -200px;
+    background: #e94d58;
+    justify-content:center;
+    align-items: center;
+}
+
+button:nth-child(2) {
+    margin-left: -200px;
+    background: white;
+    color: #e94d58;
+    justify-content:center;
+    align-items: center;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
